@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">buttons</string>
+    <string name="service_description">places small swipe zones on the screen edge next to your physical buttons to trigger power or volume actions.</string>
+</resources>
